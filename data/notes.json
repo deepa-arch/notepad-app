@@ -1,0 +1,18 @@
+{
+  "notes": [
+    {
+      "id": "note_1735478400000_abc123xyz",
+      "title": "Welcome to Offline Notepad",
+      "content": "This is your first note! You can create, edit, and delete notes. All your notes are automatically saved to your browser's localStorage.\n\nFeatures:\n- Create unlimited notes\n- Auto-save as you type\n- Export notes to JSON file\n- Import notes from JSON file\n- Works completely offline",
+      "created_at": "2024-12-29T10:00:00.000Z",
+      "updated_at": "2024-12-29T10:00:00.000Z"
+    },
+    {
+      "id": "note_1735478460000_def456uvw",
+      "title": "Shopping List",
+      "content": "- Milk\n- Eggs\n- Bread\n- Coffee\n- Vegetables",
+      "created_at": "2024-12-29T10:01:00.000Z",
+      "updated_at": "2024-12-29T10:01:00.000Z"
+    }
+  ]
+}
